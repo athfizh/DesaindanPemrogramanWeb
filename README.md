@@ -9,7 +9,7 @@
 ╚═════╝ ╚══════╝╚══════╝╚═╝     ╚═╝  ╚═╝ ╚═════╝  ╚═════╝ 
 ```
 
-# 💻 Desain Pemrograman — TI2A 2025
+# Desain Pemrograman — TI2A 2025
 
 ### *Athaulla Hafizh_DESPROG_TI2A_2025*
 
@@ -286,7 +286,5 @@ PHP         ▌  0.6%
 <sub>🔐 Repository ini merupakan dokumentasi perjalanan belajar mata kuliah <b>Desain Pemrograman</b></sub>
 
 <br/>
-
-<sub>Made with ❤️, ☕, and 🔐 by <b>Athaulla Hafizh</b> — TI2A 2025</sub>
 
 </div>
