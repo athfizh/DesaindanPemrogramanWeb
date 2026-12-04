@@ -1,4 +1,4 @@
-# Desain Pemrograman Web — TI-2A (2025)
+# Desain Pemrograman Web: TI-2A (2025)
 
 **D-IV Teknik Informatika · Politeknik Negeri Malang · Semester 3 (TI-2A)**
 
@@ -80,7 +80,7 @@ Atau letakkan folder repository di `htdocs` (XAMPP) / `www` (Laragon) lalu akses
 
 ## Author
 
-**Athaulla Hafizh** — D-IV Teknik Informatika, Politeknik Negeri Malang
+**Athaulla Hafizh**: D-IV Teknik Informatika, Politeknik Negeri Malang
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:athaullahafizh@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/athaullahafizh/)
